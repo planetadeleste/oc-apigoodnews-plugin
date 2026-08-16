@@ -2,7 +2,7 @@
 
 namespace PlanetaDelEste\ApiGoodNews\Classes\Resource\Article;
 
-use Illuminate\Http\Resources\Json\ResourceCollection;
+use PlanetaDelEste\ApiToolbox\Classes\Resource\ResourceCollection;
 
 /**
  * Class ArticleIndexCollection
